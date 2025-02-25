@@ -16,7 +16,8 @@ bank
    └*
 ```
 `bank`フォルダにはカスタムMOBsの**情報**を書き込んでいます。`*`以下には湧く場所、種類、IDなどを管理しやすいように分けていく予定です。以下には大雑把な書き方を説明していきます。
-##### `*/status.mcfunction`(以下`mcfunction`を`mcf`と省略)
+##### `*/status.mcfunction`
+(以下`mcfunction`を`mcf`と省略)
 ![](https://cdn.discordapp.com/attachments/973564567986778162/1343874057149485087/code.png?ex=67bedbbf&is=67bd8a3f&hm=fdf1f84e3f407a5dcfd6faa6fab63448cdb49224b760d64a8985b676bff06243&)
 上から順番に  
 | 設定名 | 型 | 説明 |
